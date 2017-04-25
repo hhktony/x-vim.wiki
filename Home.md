@@ -148,6 +148,7 @@ Welcome to the x-vim wiki!
 
 - :help `i_CTRL-X_CTRL-L`
 - :help `i_CTRL-N`
+- :help ins-completion
 - :help cpt
 - :help new-omni-completion
 
