@@ -1,4 +1,5 @@
 Welcome to the x-vim wiki!
+==========================
 
 ## Startup
 
@@ -31,8 +32,9 @@ Welcome to the x-vim wiki!
 - e/E
 - b/B
 - f/F
+- t/T
 - ;
-- gg/G/NG/gf/gi/''/CTRL-O/CTRL-I
+- gg/G/NG/gj/gkgf/gi/''/CTRL-O/CTRL-I
 - gd/gD/g]
 - (/) {/} / [[/]]
 
@@ -57,7 +59,7 @@ Welcome to the x-vim wiki!
 - a/i
 - w W s p { } [ ] ( ) < > " ' \`
 - cip dip yip vip =ip >ip
-- c d v y = >  ~
+- c d v y = >
 - :help text-objects
 - :help operator
 
@@ -126,7 +128,7 @@ Welcome to the x-vim wiki!
 - ctags --list-languages
 - Ctrl-]/t
 
-## Complete(1)
+## Complete
 
 | 快捷键	       | 功能                        |
 | -----------------|-----------------------------|
@@ -144,8 +146,6 @@ Welcome to the x-vim wiki!
 | `Ctrl-N/P` 	   | 根据`cpt`设置的搜索列表补全 |
 | `Ctrl-X_Ctrl-O`  | 全能补全                    |
 
-## Complete(2)
-
 - :help `i_CTRL-X_CTRL-L`
 - :help `i_CTRL-N`
 - :help ins-completion
@@ -158,7 +158,7 @@ set completeopt-=preview
 iabbrev ipdb import ipdb; ipdb.set_trace()
 ```
 
-## plugin(1)
+## Plugin
 
 - [ctrlp.vim](https://github.com/kien/ctrlp.vim)
 - [ultisnips](https://github.com/SirVer/ultisnips)
@@ -174,7 +174,7 @@ iabbrev ipdb import ipdb; ipdb.set_trace()
 - [nerdtree](https://github.com/scrooloose/nerdtree)
 - [vim-authorinfo](https://github.com/hhktony/vim-authorinfo)
 
-## profiling
+## Profiling
 
 ```bash
 time vim
@@ -203,7 +203,5 @@ python vim-profiler.py -n 30
 ## More
 
 - [Vim Cheat Sheet](http://michael.peopleofhonoronly.com/vim/)
-
 - [Vim_Tips_Wiki](http://vim.wikia.com/wiki/Vim_Tips_Wiki)
-
 - [x-vim](https://github.com/x-vim)
